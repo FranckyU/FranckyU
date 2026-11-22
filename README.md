@@ -2,18 +2,19 @@
 
 ```ruby
 I.daily do
-  mostly(["Python", "Ruby"])
+  mostly(["Ruby", "Ruby on Rails"])
 
   with_stakes_in(
     [
-      "Golang",
-      "Rust",
+      "Python",
       "Elixir"
       "Clojure",
+      "Golang",
+      "Rust",
     ]
   )
 
-  to_build("AI/ML", "SaaS", "CLI")
+  to_build("SaaS", "AI/ML")
   with("fun", "passion", "dedication")
 end
 ```
