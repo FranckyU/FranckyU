@@ -2,7 +2,7 @@
 
 → I build SaaS with Ruby on Rails
 
-→ Crafting solutions with Python, Elixir, Clojure
+→ Crafting solutions with Python, Elixir, Clojure, and a lot more
 
 → Working with algorithmic machine learning and AI
 
