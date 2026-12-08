@@ -6,4 +6,4 @@
 
 → Working with algorithmic machine learning and AI
 
-→ LLM integrations, solution architecture, API-first design, Automated workflows, Modular architectures, Distributed systems, Vertical/Horizontal scaling, Fault tolerance
+→ LLM integrations, Solution architecture, API-first design, Automated workflows, Modular architectures, Distributed systems, Vertical/Horizontal scaling, Fault tolerance
